@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oportunidad digital desde casa</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url("a_simple_flat_graphic_advertisement_slide_like_ima.png"); /* 替换为你的背景图文件名 */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.45);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  text-align: center;
+  color: white;
+  padding: 20px;
+  max-width: 400px;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+ul {
+  list-style: none;
+  margin-bottom: 25px;
+}
+
+li {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.btn {
+  background: #25D366;
+  color: white;
+  padding: 18px 40px;
+  font-size: 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+</style>
+</head>
+<body>
+<div class="overlay">
+  <div class="content">
+    <h1>Oportunidad digital desde casa</h1>
+    <p>Participa en actividades digitales desde tu celular</p>
+    <ul>
+      <li>✓ Actividades sencillas</li>
+      <li>✓ Horarios flexibles</li>
+      <li>✓ Pagos diarios</li>
+    </ul>
+    <button class="btn" onclick="goWhatsApp()">CONTÁCTANOS POR WHATSAPP</button>
+  </div>
+</div>
+
+<script>
+// 10 个秘鲁 WhatsApp 账号，点击按钮随机分配
+const whatsappNumbers = [
+"https://wa.me/51911111111",
+"https://wa.me/51922222222",
+"https://wa.me/51933333333",
+"https://wa.me/51944444444",
+"https://wa.me/51955555555",
+"https://wa.me/51966666666",
+"https://wa.me/51977777777",
+"https://wa.me/51988888888",
+"https://wa.me/51999999999",
+"https://wa.me/51912345678"
+];
+
+function goWhatsApp() {
+  const random = whatsappNumbers[Math.floor(Math.random() * whatsappNumbers.length)];
+  window.location.href = random;
+}
+</script>
+</body>
+</html>
